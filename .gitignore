@@ -1,0 +1,8 @@
+.env*
+*.key
+*.pem
+*.pfx
+*.p12
+credentials*.json
+service-account*.json
+secrets/

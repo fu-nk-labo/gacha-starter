@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121721">
+  <title>星巡りの標本箱</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="cards.js"></script>
+  <script defer src="gacha.js"></script>
+</head>
+<body>
+  <main class="layout">
+    <header class="hero">
+      <div class="hero-art" aria-hidden="true">✦</div>
+      <h1 id="title">星巡りの標本箱</h1>
+      <p id="description">星のかけらを引いて、標本を集めよう。</p>
+      <div class="actions">
+        <button type="button" data-draw="1" disabled>1回引く</button>
+        <button type="button" data-draw="10" disabled>10回引く</button>
+      </div>
+      <p id="status" role="status"></p>
+      <details>
+        <summary>排出率</summary>
+        <p id="rates"></p>
+      </details>
+    </header>
+    <section id="result-section" aria-labelledby="result-title" hidden>
+      <h2 id="result-title">今回の結果</h2>
+      <ul class="cards" id="results"></ul>
+    </section>
+    <section aria-labelledby="collection-title">
+      <div class="section-heading">
+        <h2 id="collection-title">図鑑</h2>
+        <span id="progress"></span>
+      </div>
+      <ul class="cards" id="collection"></ul>
+    </section>
+  </main>
+</body>
+</html>
